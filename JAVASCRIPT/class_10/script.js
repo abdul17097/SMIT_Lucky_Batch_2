@@ -29,7 +29,7 @@ for -> known itration/count condition
 let students = ["stu1", "stu2", "stu3", "stu4"];
 
 for (let index = 0; index < students.length; index++) {
-  console.log(index);
+  //   console.log(index);
 
   console.log(students[index]);
 }
