@@ -157,7 +157,7 @@
 // }
 // addition(2, 4, 5, 7, 8, 4, 6, 8, 3, 6, 8, 5, 3, 5, 7, 8, 65, 34, 65);
 
-const [name, ...rest] = ["Hamid", "Admin", "xyz", "test", "wer"];
+// const [name, ...rest] = ["Hamid", "Admin", "xyz", "test", "wer"];
 
-console.log(name);
-console.log(rest);
+// console.log(name);
+// console.log(rest);
