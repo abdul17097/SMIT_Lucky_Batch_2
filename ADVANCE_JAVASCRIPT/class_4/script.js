@@ -88,8 +88,8 @@ const products = [
 // console.log(result);
 
 // sort
-console.log(products);
+// console.log(products);
 
-products.sort((a, b) => b.price - a.price);
+// products.sort((a, b) => b.price - a.price);
 
-console.log(products);
+// console.log(products);
