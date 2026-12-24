@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script async src="script.js"></script>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    #product-card {
+      width: 300px;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    #product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-image-container {
+      position: relative;
+    }
+
+    .product-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Product Icons */
+    .product-icons {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .product-icon {
+      width: 35px;
+      height: 35px;
+      border: none;
+      border-radius: 50%;
+      background: white;
+      color: #333;
+      font-size: 19px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      transition: 0.3s ease;
+    }
+
+    .product-icon:hover {
+      background: #2563eb;
+      color: white;
+    }
+
+    .product-details {
+      padding: 20px;
+    }
+
+    .product-title {
+      font-size: 22px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .product-description {
+      font-size: 14px;
+      color: #777;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .product-price {
+      font-size: 20px;
+      font-weight: bold;
+      color: #16a34a;
+      margin-bottom: 15px;
+    }
+
+    .add-to-cart-btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .add-to-cart-btn:hover {
+      background: #1d4ed8;
+    }
+  </style>
+  <body>
+    <!-- <ul id="fruits">
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Mango</li>
+      <li>Orange</li>
+    </ul> -->
+
+    <div id="product-card" class="product-card">
+      <div class="product-image-container">
+        <img
+          id="product-image"
+          class="product-image"
+          src="https://placehold.co/600x400"
+          alt="Product Image"
+        />
+
+        <div class="product-icons">
+          <button
+            id="favorite-icon"
+            class="product-icon"
+            type="button"
+            aria-label="Add to favorites"
+            title="Favorite"
+          >
+            ♥
+          </button>
+
+          <button
+            id="detail-icon"
+            class="product-icon"
+            type="button"
+            aria-label="View product details"
+            title="Details"
+          >
+            ⓘ
+          </button>
+        </div>
+      </div>
+
+      <div class="product-details">
+        <h2 id="product-title" class="product-title">Premium Headphones</h2>
+
+        <p id="product-description" class="product-description">
+          Enjoy high-quality sound with comfortable design and advanced noise
+          cancellation.
+        </p>
+
+        <p id="product-price" class="product-price">$59.99</p>
+
+        <button id="add-to-cart" class="add-to-cart-btn" type="button">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
